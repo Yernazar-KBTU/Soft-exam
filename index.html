@@ -467,6 +467,7 @@ ol.addEventListener('click',e=>{const b=e.target.closest('button');if(b)load(+b.
 v.addEventListener('ended',()=>{if(i+1<V.length)load(i+1,true)});load(0,false);}
 sePL(window.SE_VIDS,document.getElementById('allv'),document.getElementById('chap'));
 sePL(window.SE_V0,document.getElementById('v0v'),document.getElementById('v0chap'));
+document.addEventListener('error',e=>{const o=e.target;if(o.tagName==='VIDEO'&&o.src.includes('cdn.jsdelivr.net/gh/')){const t=o.currentTime;o.src=o.src.replace('https://cdn.jsdelivr.net/gh/Yernazar-KBTU/Soft-exam@main/','https://raw.githubusercontent.com/Yernazar-KBTU/Soft-exam/main/');o.load();if(t)o.currentTime=t}},true);
 (()=>{document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(o=>{if(o!==e.target)o.pause()})},true);})();
 </script>
 <footer class="credit wrap"><span class="en">Site created by 3rd-year student <b>Altynbekov Yernazar (Kirishima)</b></span><span class="ru">Сайт создан студентом 3 курса <b>Алтынбеков Ерназар (Kirishima)</b></span><br>
